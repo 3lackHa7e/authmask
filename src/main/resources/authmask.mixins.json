@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.authmask.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ChatScreenMixin",
+    "EditBoxMixin",
+    "ChatComponentMixin",
+    "CommandHistoryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
